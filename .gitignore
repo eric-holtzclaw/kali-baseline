@@ -1,0 +1,29 @@
+# System files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Backup files
+*.backup
+*.bak
+system-backup-*
+
+# Package lists (too large for git)
+packages/installed-packages.txt
+packages/apt-packages.txt
+
+# Environment files
+configs/environment-vars.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Go
+go.mod
+go.sum

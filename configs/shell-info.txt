@@ -1,0 +1,2 @@
+/usr/bin/zsh
+Zsh version: zsh 5.9 (x86_64-debian-linux-gnu)
