@@ -92,5 +92,9 @@ if [ -d "configs" ]; then
     cp -r configs/* ~/ 2>/dev/null || true
 fi
 
+# Configure display and screen settings
+echo "🖥️ Configuring display settings..."
+./scripts/configure-display-settings.sh
+
 echo "✅ Kali Baseline installation completed!"
 echo "🔄 Please restart your shell or run 'source ~/.zshrc' to apply changes"
