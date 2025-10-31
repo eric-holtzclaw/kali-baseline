@@ -32,6 +32,9 @@ sudo ./install.sh
 - `packages/` - Package lists and installation scripts
 - `configs/` - Configuration files and dotfiles
 - `scripts/` - Automated installation and setup scripts
+  - `configure_xfce_display.sh` - Configure 12-hour clock and disable screen lock (XFCE)
+  - `add_cursor_to_panel.sh` - Add Cursor app to XFCE panel launcher
+  - See `CFORD_xfce_display_config.md` and `CFORD_cursor_panel_launcher.md` for documentation
 - `tools/` - Custom tools and utilities
 - `docs/` - Documentation and notes
 
@@ -40,5 +43,26 @@ sudo ./install.sh
 - Automated package installation
 - Custom tool installations (Go, Python packages, etc.)
 - Configuration file management
+- XFCE desktop configuration (12-hour clock, screen lock disable, panel launchers)
 - Environment setup scripts
 - Backup and restore capabilities
+
+## XFCE Configuration Scripts
+
+### Display Settings
+```bash
+./scripts/configure_xfce_display.sh
+```
+Configures:
+- 12-hour clock format with AM/PM
+- Disabled screen locking on suspend/hibernate
+- Disabled screen locking on session shutdown
+- Disabled screensaver lock
+
+### Panel Launcher
+```bash
+./scripts/add_cursor_to_panel.sh
+```
+Adds Cursor application to XFCE panel launcher for quick access.
+
+See CFORD documentation files in `scripts/` directory for complete details.
